@@ -1,0 +1,13 @@
+{
+  "name": "cz10",
+  "version": "1.0.0",
+  "description": "CZ10 Calculator",
+  "private": true,
+  "dependencies": {
+    "@capacitor/android": "^6.1.2",
+    "@capacitor/core": "^6.1.2"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^6.1.2"
+  }
+}
